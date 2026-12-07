@@ -4,11 +4,11 @@ A minimal GitHub Pages academic homepage.
 
 ## How to deploy
 
-1. Create a GitHub repository named `cchptr204.github.io`.
+1. Create a GitHub repository named `broiron.github.io`.
 2. Upload all files in this folder to the repository root.
 3. Go to **Settings → Pages**.
 4. Set the source to the `main` branch and root folder.
-5. Visit `https://cchptr204.github.io`.
+5. Visit `https://broiron.github.io`.
 
 ## What to edit
 
